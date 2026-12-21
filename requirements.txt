@@ -1,0 +1,11 @@
+openai
+gradio
+python-dotenv
+faster-whisper
+ctranslate2==4.6.0
+setuptools<81
+av==16.1.0
+pypdf
+python-docx
+python-pptx
+openpyxl
